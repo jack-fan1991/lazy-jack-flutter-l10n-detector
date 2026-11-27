@@ -2,6 +2,10 @@
 
 [English](README.md) | [繁體中文](README.zh-TW.md)
 
+[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/jackFan.flutter-l10n-detector?label=VS%20Code%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=jackFan.flutter-l10n-detector) [![Installs](https://img.shields.io/visual-studio-marketplace/i/jackFan.flutter-l10n-detector)](https://marketplace.visualstudio.com/items?itemName=jackFan.flutter-l10n-detector)
+
+- **VS Code Marketplace**: [Lazy Locale Detector – Flutter l10n Assistant](https://marketplace.visualstudio.com/items?itemName=jackFan.flutter-l10n-detector)
+
 ## Key Features
 
 * Streamlines the Flutter l10n workflow by **detecting** and **refactoring** hardcoded strings.
